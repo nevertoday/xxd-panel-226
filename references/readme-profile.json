@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 226｜Iced Cookie Bas-Relief: remakes a photo's subject together with its essential setting and relationships as one small iced-cookie bas-relief — a consistent miniature world in royal icing, fondant and soft clay, with thick rounded outlines, shallow raised forms, softly bevelled edges, a few layers of piped icing and pressed texture, and a matte, finely grainy baked surface rather than plastic shine — kept small like a seal in wide white space, in bright soft icing colours drawn from the photo (cream white, sky blue, lake teal, fresh green, butter yellow, apricot, coral pink), with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-226 or asks for iced cookie, fondant, sugar-cookie relief or soft-clay miniature art from a photo.",
+  "skill_description": "XXD Panel 226｜Toasty-Edged Biscuits · Icing Bas-Relief · Bakery Gift: remakes a photo's subject together with its essential setting and relationships as one small iced-cookie bas-relief — a consistent miniature world in royal icing, fondant and soft clay, with thick rounded outlines, shallow raised forms, softly bevelled edges, a few layers of piped icing and pressed texture, and a matte, finely grainy baked surface rather than plastic shine — kept small like a seal in wide white space, in bright soft icing colours drawn from the photo (cream white, sky blue, lake teal, fresh green, butter yellow, apricot, coral pink), with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-226 or asks for iced cookie, fondant, sugar-cookie relief or soft-clay miniature art from a photo. Formerly Iced Cookie Bas-Relief.",
   "short_description": "焦黄烤边饼·糖霜浅浮雕·烘焙伴手礼：把照片主体连同环境做成一枚哑光、圆润的糖霜曲奇小浮雕",
   "zh-CN": {
     "name": "焦黄烤边饼·糖霜浅浮雕·烘焙伴手礼",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Iced Cookie Bas-Relief",
+    "name": "Toasty-Edged Biscuits · Icing Bas-Relief · Bakery Gift",
+    "old_name": "Iced Cookie Bas-Relief",
+    "open": "The icing feels slightly grainy and matte, with softly rounded corners. Valleys, kittens and restaurants are all baked into biscuits on a milky-white ground.",
+    "points": [
+      {
+        "title": "Use the foliage's dark green for big lettering",
+        "text": "In the green parrot image, the bird perches on a branch, gripping it with its feet. The dark greens of the foliage in the photo are borrowed for the large olive-green lettering in the upper-right corner and the scattered leaves. The dark lettering and the foliage at the lower left balance each other diagonally, framing the bird in the middle so the right side doesn't feel empty.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "The tarmac becomes a pale grey strip of icing",
+        "text": "In the valley-at-sunset image, the stark cliff is built from rounded blocks of pale beige-brown stone. The tarmac road in the lower right becomes a pale grey strip of icing too. Your eye lands first on the yellow sun in a gap in the clouds, then follows the winding grey-white road as it bends out of the bottom of the image.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "The trick is to make the surroundings a matte bas-relief too, with a toasted biscuit edge around the outside. Describe gently rounded edges and a fine grain so the surface looks dry rather than shiny. Try an old railway station: turn the platform and white smoke into rounded biscuits, and the whole scene still hangs together.",
+    "trick_prompt": "Make the subject and surroundings into an iced-biscuit bas-relief, with a toasted biscuit edge showing around the outside, gently rounded edges and a matte, fine-grained surface. Pick out the bright colours in the original photo and turn them into soft icing colours; use a milky-white ground with plenty of open space.",
+    "when": "This works for a cat wearing a bandana, a bird on a branch or a cup of something hot. Even a dim restaurant interior can come out bright.",
     "tagline": "Turns the subject and setting of a photo into one small, matte, rounded iced-cookie relief.",
     "look": "This is not a cookie texture laid over the subject: the subject and the setting and relationships it needs are all remade as one miniature bas-relief in royal icing, fondant and soft clay, like a real baked, hand-piped cookie. Outlines are thick and rounded, forms rise only slightly, edges are softly bevelled, and detail is simplified to a few layers of icing, pressed texture and relief; the surface is matte, smooth and finely grainy, with no plastic shine. The cookie sits small like a seal in wide white space. Colours are bright icing tones translated from the photo, such as cream white, sky blue, lake teal, fresh green, butter yellow, apricot and coral pink. A few quiet words rest in the empty space.",
     "traits": ["Iced cookie", "Miniature bas-relief", "Rounded bevels", "Small seal-like form", "Pastel icing colours"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "アイシングクッキーの浅浮き彫り",
-    "tagline": "写真の主役と場面をいっしょに、マットで丸みのある小さなアイシングクッキーの浮き彫りにします。",
+    "name": "焼き色ビスケット・アイシング浅浮き彫り・焼き菓子の手土産",
+    "old_name": "アイシングクッキーの浅浮き彫り",
+    "open": "触ると少しざらりとした、つや消しのアイシング。角は丸く、やわらかな仕上がりです。谷あいも、子猫も、レストランも、生成り色の地の上で焼き上げたビスケットになっています。",
+    "points": [
+      {
+        "title": "枝葉の深緑で大きな文字をつくる",
+        "text": "緑のオウムの絵では、鳥が枝をつかんでとまっています。元の写真の枝葉にある深緑を借りて、右上の大きなオリーブグリーンの文字と散らした葉にしています。右上の深緑の文字が左下の枝葉と対角線をつくり、鳥を真ん中に囲むので、右側が空いた感じになりません。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "アスファルトの道が灰白色のアイシング帯に",
+        "text": "谷あいの夕日の絵では、険しい崖が角の丸い淡いベージュブラウンの石になっています。右下のアスファルトの道も、灰白色のアイシング帯になっています。雲の向こうの黄色い太陽に目がとまり、それからくねる灰白色の道をたどって、画面の下へ抜けていきます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "コツは、周りの風景までつや消しの浅浮き彫りにして、外側に焼き色のついたビスケットの縁を残すことです。やわらかな面取りと細かな粒感をはっきり書くと、表面がさらりとして、光沢が出ません。古い駅に置き換えて、ホームも白い煙も丸みのあるビスケットにすれば、同じように一体感が出ます。",
+    "trick_prompt": "主役と周囲の風景をアイシングクッキーの浅浮き彫りにし、縁には焼き色のついたビスケット生地を見せる。やわらかな面取り、つや消しの細かな粒感。元の写真の明るい色をやわらかなアイシング色に置き換え、生成り色の背景に大きな余白。",
+    "when": "三角巾を巻いた猫、枝にとまる小鳥、温かい飲み物に合います。光の弱いレストランの室内も、明るい焼き菓子の絵にできます。",
+    "tagline": "写真の主役と風景を一緒に、つや消しで丸みのある、小さなアイシングクッキーの浅浮き彫りにします。",
     "look": "主役にクッキーの質感をかぶせるのではなく、主役と必要な環境や関係をまとめて、アイシング、フォンダン、ソフトクレイの小さな浅浮き彫りに作り直します。本当に焼いて手で絞ったクッキーのようです。輪郭は丸く厚みがあり、わずかに盛り上がり、縁は柔らかく面取りされ、細部は数層のアイシング、型押し、浮き彫りだけに簡略化されます。表面はマットできめ細かく、細かな粒があり、プラスチックのような光沢はありません。クッキーは小さな印章のように置かれ、まわりは広い余白です。色は写真から訳した明るいアイシングの色で、クリームホワイト、空色、湖の青緑、若草色、バターイエロー、アプリコット、コーラルピンクなど。余白に静かに数文字が入ります。",
-    "traits": ["アイシングクッキー", "小さな浅浮き彫り", "丸い面取り", "印章のような小ささ", "アイシングのパステル"],
+    "traits": ["アイシングクッキー", "浅浮き彫りのミニチュア", "丸みのある面取り", "小さなスタンプ風", "アイシングのパステルカラー"],
     "good": [
       "形がシンプルで親しみやすい主役：猫、小さな車、小屋、アイスクリーム",
       "シンプルな場面のある写真：海辺の灯台、芝生の犬、窓辺の花",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "아이싱 쿠키 얕은 부조",
-    "tagline": "사진의 주인공과 장면을 함께 무광의 둥근 아이싱 쿠키 작은 부조로 만듭니다.",
+    "name": "노릇한 쿠키 테두리 · 아이싱 얕은 부조 · 베이커리 선물",
+    "old_name": "아이싱 쿠키 얕은 부조",
+    "open": "만져 보면 살짝 거친 무광 아이싱이고, 모서리는 둥글고 부드러워요. 계곡과 고양이, 식당까지 모두 우윳빛 바탕 위에 구워 낸 바삭한 쿠키가 됐어요.",
+    "points": [
+      {
+        "title": "잎의 짙은 초록을 빌려 쓴 큰 글자",
+        "text": "초록 앵무새 그림에서는 새가 나뭇가지를 움켜쥐고 앉아 있어요. 사진 속 잎의 짙은 초록을 빌려 오른쪽 위에 올리브색 큰 글자와 흩어진 잎을 만들었어요. 짙은 초록 글자 덩어리와 왼쪽 아래의 잎이 대각선으로 짝을 이루며 새를 가운데 감싸요. 그래서 오른쪽이 허전하지 않아요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "아스팔트 길이 회백색 아이싱 띠로",
+        "text": "계곡의 노을 그림에서는 험준한 절벽이 모서리 둥근 연한 베이지빛 갈색 돌덩이로 쌓였어요. 오른쪽 아래 아스팔트 길도 회백색 아이싱 띠가 됐어요. 시선은 먼저 구름 뒤의 노란 해에 닿고, 굽이치는 회백색 길을 따라 그림 아래로 빠져나가요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "비결은 주변 풍경까지 무광 얕은 부조로 만들고, 바깥 둘레에 노릇하게 구운 쿠키 가장자리를 남기는 거예요. 부드러운 모서리와 미세한 알갱이를 분명히 적어야 표면이 보송하고 번들거리지 않아요. 오래된 기차역으로 바꿔도 승강장과 흰 연기를 둥근 모서리의 쿠키로 구우면 한 세트처럼 보여요.",
+    "trick_prompt": "중심 소재와 주변 환경을 아이싱 쿠키 얕은 부조로 만들기, 바깥 가장자리에는 노릇하게 구운 쿠키 테두리 드러내기, 부드러운 모서리와 무광 미세 입자 표면; 원본 사진의 밝은 색을 부드러운 아이싱 색으로 옮기기, 우윳빛 바탕에 넓은 여백.",
+    "when": "삼각 스카프를 두른 고양이, 나뭇가지 위의 작은 새, 따뜻한 음료 한 잔에 잘 어울려요. 빛이 어두운 식당 실내도 환하게 구워 낼 수 있어요.",
+    "tagline": "사진 속 중심 소재와 배경을 함께 둥글고 작은 무광 아이싱 쿠키 부조로 만들어요.",
     "look": "주인공에 쿠키 질감만 씌우는 것이 아니라, 주인공과 꼭 필요한 환경과 관계를 모두 아이싱, 퐁당, 소프트 클레이로 된 작은 얕은 부조로 다시 만듭니다. 실제로 굽고 손으로 짜 장식한 쿠키 같습니다. 윤곽은 둥글고 두툼하며 살짝만 솟아 있고, 가장자리는 부드럽게 모를 깎았으며, 세부는 몇 겹의 아이싱, 눌러 찍은 무늬, 부조만으로 단순하게 표현합니다. 표면은 무광으로 매끄럽고 미세한 입자가 있으며 플라스틱 같은 광택은 없습니다. 쿠키는 작은 낙관처럼 놓이고 주변은 넓은 여백입니다. 색은 사진에서 옮겨 온 밝은 아이싱 색으로 크림 화이트, 하늘색, 호수 청록, 연두, 버터 노랑, 살구색, 산호 분홍 등입니다. 여백에 조용히 몇 글자가 들어갑니다.",
-    "traits": ["아이싱 쿠키", "미니어처 얕은 부조", "둥근 모서리", "낙관 같은 작은 크기", "아이싱 파스텔"],
+    "traits": ["아이싱 쿠키", "미니어처 얕은 부조", "둥근 모서리", "작은 도장 형태", "부드러운 아이싱 색조"],
     "good": [
       "형태가 단순하고 친근한 주인공: 고양이, 작은 자동차, 오두막, 아이스크림",
       "간단한 장면이 있는 사진: 바닷가 등대, 잔디 위 강아지, 창가의 꽃",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "نقش بارز على كعكة مزيّنة بالسكر",
-    "tagline": "يحوّل العنصر الرئيسي ومشهده في الصورة إلى نقش بارز صغير مستدير غير لامع على كعكة مزيّنة بالسكر.",
+    "name": "حوافّ محمّصة · نقش قليل البروز بكريمة السكر · هدية مخبوزة",
+    "old_name": "نقش بارز على كعكة مزيّنة بالسكر",
+    "open": "سطح كريمة السكر مطفأ ومحبّب قليلاً، وحوافه مستديرة وناعمة. الوادي والقطة الصغيرة والمطعم، كلها تحوّلت إلى بسكويت هشّ على قاعدة بلون كريمي فاتح.",
+    "points": [
+      {
+        "title": "خضرة الأوراق الداكنة تصوغ كلمات كبيرة",
+        "text": "في صورة الببغاء الأخضر، يقف الطائر ممسكاً بغصن. استُعير اللون الأخضر الداكن للأوراق في الصورة الأصلية ليصبح كلمات كبيرة بلون الزيتون وأوراقاً متناثرة في الزاوية العليا اليمنى. تشكل الكتلة الداكنة مع الأوراق في أسفل اليسار خطاً قطرياً، وتحيط بجسم الطائر في الوسط، فلا تبدو الجهة اليمنى فارغة.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "الطريق الأسفلتي شريط من كريمة السكر الرمادية المائلة إلى الأبيض",
+        "text": "في صورة غروب الوادي، صارت الجروف الوعرة كتلاً حجرية مستديرة بلون بني فاتح مائل إلى البيج. وصار الطريق الأسفلتي في أسفل اليمين شريطاً من كريمة السكر الرمادية المائلة إلى الأبيض. تقع العين أولاً على الشمس الصفراء خلف السحب، ثم تتبع الطريق الرمادي المنحني حتى يخرج من أسفل الصورة.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "السر هو أن تجعل البيئة أيضاً نقشاً قليل البروز مطفأ، مع ترك حافة بسكويت مخبوزة ذهبية حول الأطراف. اذكر الحوافّ اللينة المستديرة والملمس المحبّب قليلاً، ليبدو السطح جافاً بلا لمعان. انقل الفكرة إلى محطة قطار قديمة، وحوّل الرصيف والدخان الأبيض إلى بسكويت مستدير الحواف، وستظل العناصر متناسقة.",
+    "trick_prompt": "اجعل العنصر الرئيسي والبيئة نقشاً قليل البروز من بسكويت مزين بكريمة السكر، مع حافة بسكويت مخبوزة ذهبية ظاهرة حول الخارج، وحوافّ مستديرة لينة وملمس مطفأ محبّب قليلاً؛ حوّل الألوان الزاهية في الصورة الأصلية إلى ألوان ناعمة من كريمة السكر، مع قاعدة كريمية فاتحة ومساحة فارغة واسعة.",
+    "when": "يناسب قطاً يضع وشاحاً مثلثاً، أو عصفوراً على غصن، أو كوباً من مشروب ساخن. ويمكن أيضاً تحويل مشهد داخلي لمطعم خافت الإضاءة إلى صورة مشرقة.",
+    "tagline": "يحوّل العنصر الرئيسي ومشهد الصورة معاً إلى قطعة صغيرة من بسكويت مزين بكريمة السكر، بسطح مطفأ وحوافّ مستديرة.",
     "look": "ليس الأمر ملمس كعكة يوضع فوق العنصر، بل يُعاد صنع العنصر مع ما يلزمه من محيط وعلاقات نقشاً بارزاً مصغّراً واحداً من الجليز الملكي والفوندان والصلصال الطري، كأنه كعكة حقيقية مخبوزة ومزيّنة باليد. الحدود سميكة مستديرة، والأشكال بارزة قليلاً، والحواف مشطوفة بنعومة، والتفاصيل مختزلة إلى طبقات قليلة من الجليز ونقوش مضغوطة؛ والسطح غير لامع ناعم بحبيبات دقيقة، بلا بريق بلاستيكي. تجلس الكعكة صغيرة كالختم وسط فراغ أبيض واسع. الألوان درجات جليز مشرقة مترجمة من الصورة، مثل الأبيض الكريمي وأزرق السماء وفيروزي البحيرة والأخضر الطري والأصفر الزبدي والمشمشي والوردي المرجاني. وتستقر في الفراغ كلمات قليلة هادئة.",
-    "traits": ["كعكة مزيّنة بالسكر", "نقش بارز مصغّر", "حواف مستديرة مشطوفة", "شكل صغير كالختم", "ألوان جليز فاتحة"],
+    "traits": ["بسكويت مزين بكريمة السكر", "نقش مصغّر قليل البروز", "حوافّ مستديرة", "ختم صغير الحجم", "ألوان كريمة السكر الباستيلية"],
     "good": [
       "عناصر بسيطة محببة: قطة، سيارة صغيرة، كوخ، مخروط آيس كريم",
       "صور بمحيط بسيط: منارة على البحر، كلب على العشب، زهور على حافة نافذة",

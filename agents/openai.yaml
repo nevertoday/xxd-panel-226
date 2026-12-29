@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 226"
   short_description: "焦黄烤边饼·糖霜浅浮雕·烘焙伴手礼：把照片主体连同环境做成一枚哑光、圆润的糖霜曲奇小浮雕"
-  default_prompt: "Use $xxd-panel-226 to turn my photo into Iced Cookie Bas-Relief artwork."
+  default_prompt: "Use $xxd-panel-226 to turn my photo into Toasty-Edged Biscuits artwork."

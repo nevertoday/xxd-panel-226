@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 226｜Iced Cookie Bas-Relief
+# XXD Panel 226｜Toasty-Edged Biscuits · Icing Bas-Relief · Bakery Gift
 
 **Turns the subject and setting of a photo into one small, matte, rounded iced-cookie relief.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The icing feels slightly grainy and matte, with softly rounded corners. Valleys, kittens and restaurants are all baked into biscuits on a milky-white ground.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Use the foliage&#x27;s dark green for big lettering"><br><strong>Use the foliage's dark green for big lettering</strong><br>In the green parrot image, the bird perches on a branch, gripping it with its feet. The dark greens of the foliage in the photo are borrowed for the large olive-green lettering in the upper-right corner and the scattered leaves. The dark lettering and the foliage at the lower left balance each other diagonally, framing the bird in the middle so the right side doesn't feel empty.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The tarmac becomes a pale grey strip of icing"><br><strong>The tarmac becomes a pale grey strip of icing</strong><br>In the valley-at-sunset image, the stark cliff is built from rounded blocks of pale beige-brown stone. The tarmac road in the lower right becomes a pale grey strip of icing too. Your eye lands first on the yellow sun in a gap in the clouds, then follows the winding grey-white road as it bends out of the bottom of the image.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The trick is to make the surroundings a matte bas-relief too, with a toasted biscuit edge around the outside. Describe gently rounded edges and a fine grain so the surface looks dry rather than shiny. Try an old railway station: turn the platform and white smoke into rounded biscuits, and the whole scene still hangs together.
+
+Copy this line:
+
+> Make the subject and surroundings into an iced-biscuit bas-relief, with a toasted biscuit edge showing around the outside, gently rounded edges and a matte, fine-grained surface. Pick out the bright colours in the original photo and turn them into soft icing colours; use a milky-white ground with plenty of open space.
+
+**When to use it:** This works for a cat wearing a bandana, a bird on a branch or a cup of something hot. Even a dim restaurant interior can come out bright.
+
+**Formerly:** Iced Cookie Bas-Relief<br>**Keywords:** Iced cookie · Miniature bas-relief · Rounded bevels · Small seal-like form · Pastel icing colours
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 226 prompt.
 
-- **What it looks like:** This is not a cookie texture laid over the subject: the subject and the setting and relationships it needs are all remade as one miniature bas-relief in royal icing, fondant and soft clay, like a real baked, hand-piped cookie. Outlines are thick and rounded, forms rise only slightly, edges are softly bevelled, and detail is simplified to a few layers of icing, pressed texture and relief; the surface is matte, smooth and finely grainy, with no plastic shine. The cookie sits small like a seal in wide white space. Colours are bright icing tones translated from the photo, such as cream white, sky blue, lake teal, fresh green, butter yellow, apricot and coral pink. A few quiet words rest in the empty space.
-- **Keywords:** Iced cookie · Miniature bas-relief · Rounded bevels · Small seal-like form · Pastel icing colours
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
